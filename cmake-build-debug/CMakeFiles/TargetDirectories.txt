@@ -1,0 +1,3 @@
+C:/Users/rapor/OneDrive - Berufsbildungszentrum Schaffhausen/Dokumente/HF/6.Semester/Softwareentwicklung/repetition-hf-softwareentwicklung/UML und KlassenerstellungCode/cmake-build-debug/CMakeFiles/UML_und_KlassenerstellungCode.dir
+C:/Users/rapor/OneDrive - Berufsbildungszentrum Schaffhausen/Dokumente/HF/6.Semester/Softwareentwicklung/repetition-hf-softwareentwicklung/UML und KlassenerstellungCode/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/rapor/OneDrive - Berufsbildungszentrum Schaffhausen/Dokumente/HF/6.Semester/Softwareentwicklung/repetition-hf-softwareentwicklung/UML und KlassenerstellungCode/cmake-build-debug/CMakeFiles/rebuild_cache.dir
